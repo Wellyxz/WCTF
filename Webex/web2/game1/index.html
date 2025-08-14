@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Catch the Bunny</title>
+</head>
+<body>
+    <div class="night-toggle" id="night-toggle">
+        <span>☀️</span>
+        <div class="night-toggle-slider"></div>
+        <span>🌙</span>
+    </div>
+
+    <div class="main-menu" id="main-menu">
+        <h1>Catch the Bunny!</h1>
+        <p class="level-info">Choose your level:</p>
+        <div class="level-buttons">
+            <button class="menu-btn level-select-btn active" data-level="1">Level 1</button>
+            <button class="menu-btn level-select-btn" data-level="2">Level 2</button>
+            <button class="menu-btn level-select-btn" data-level="3">Level 3</button>
+        </div>
+        <div class="progress-container">
+            <div class="progress-bar" id="level-progress" style="width: 0%"></div>
+        </div>
+        <p class="level-info">Your highest score: <span id="highest-score">0</span></p>
+        <button class="menu-btn" id="play-btn">Play Game</button>
+    </div>
+
+    <div id="game-screen" class="hidden">
+        <h1>Catch the Bunny!</h1>
+        <div class="level-container">
+            <div>
+                <button class="level-btn" data-level="1">Level 1</button>
+                <button class="level-btn" data-level="2">Level 2</button>
+                <button class="level-btn" data-level="3">Level 3</button>
+            </div>
+            <button class="level-btn" id="menu-btn">Main Menu</button>
+        </div>
+        <div class="score-panel">
+            <p class="score">Score: <span id="score">0</span></p>
+            <p class="time">Time: <span id="time">30</span>s</p>
+            <button class="start-btn" id="start-btn">Start Game</button>
+        </div>
+         <p style="color: transparent;">_t1d4k_m45l4h_h3ngk3r}</p>
+        <div class="game-container" id="game-container">
+            <div class="sun"></div>
+            <div class="moon"></div>
+            <div class="cloud" style="top: 40px; animation-duration: 25s;"></div>
+            <div class="cloud" style="top: 80px; animation-duration: 30s; animation-delay: 5s;"></div>
+            <div class="bunny" id="bunny">
+                <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyMDAgMjAwIj48ZWxsaXBzZSBjeD0iMTAwIiBjeT0iMTMwIiByeD0iNzAiIHJ5PSI2MCIgZmlsbD0iI2YwZTRkNyIvPjxjaXJjbGUgY3g9IjEwMCIgY3k9IjgwIiByPSI1MCIgZmlsbD0iI2YwZTRkNyIvPjxlbGxpcHNlIGN4PSI3MCIgY3k9IjQwIiByeD0iMTUiIHJ5PSI0MCIgZmlsbD0iI2YwZTRkNyIgdHJhbnNmb3JtPSJyb3RhdGUoLTIwLCA3MCwgNDApIi8+PGVsbGlwc2UgY3g9IjEzMCIgY3k9IjQwIiByeD0iMTUiIHJ5PSI0MCIgZmlsbD0iI2YwZTRkNyIgdHJhbnNmb3JtPSJyb3RhdGUoMjAsIDEzMCwgNDApIi8+PGNpcmNsZSBjeD0iODAiIGN5PSI3MCIgcj0iMTAiIGZpbGw9IiMzMzMiLz48Y2lyY2xlIGN4PSIxMjAiIGN5PSI3MCIgcj0iMTAiIGZpbGw9IiMzMzMiLz48ZWxsaXBzZSBjeD0iMTAwIiBjeT0iOTAiIHJ4PSI4IiByeT0iNSIgZmlsbD0iI2ZmYjZjMSIvPjxwYXRoIGQ9Ik04NSAxMDVRMTAwIDEyMCAxMTUgMTA1IiBmaWxsPSJub25lIiBzdHJva2U9IiMzMzMiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iNjAiIGN5PSIxMzAiIHI9IjE1IiBmaWxsPSIjZjBkN2U0Ii8+PGNpcmNsZSBjeD0iMTQwIiBjeT0iMTMwIiByPSIxNSIgZmlsbD0iI2YwZDdlNCIvPjwvc3ZnPg==" alt="Bunny">
+            </div>
+            <div class="grass"></div>
+            <div class="flower" style="left: 40px;"></div>
+            <div class="flower" style="left: 150px;"></div>
+            <div class="flower" style="left: 350px;"></div>
+            <div class="flower" style="left: 500px;"></div>
+            <div class="game-over" id="game-over">
+                <p>Game Over!</p>
+                <p>Your score: <span id="final-score">0</span></p>
+                <p>Level progress: <span id="level-up-message"></span></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"> </script>
+</body>

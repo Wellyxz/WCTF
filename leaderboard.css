@@ -1,0 +1,222 @@
+/* === RESET DASAR === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* === VARIABEL WARNA === */
+:root {
+    --bg-dark: #0d0d0d;
+    --accent: #00ffcc; /* Warna hijau neon */
+    --text: #ffffff;
+    --muted: #aaa;
+    --header-bg: rgba(0, 0, 0, 0.7);
+    --table-bg: #1a1a1a;
+    --table-border: #00ffc3;
+    --row-dark: rgba(255, 255, 255, 0.05);
+    --row-light: rgba(255, 255, 255, 0.02);
+    --title-color: #ff9900; /* Warna khusus untuk gelar */
+}
+
+/* === BODY & GENERAL LAYOUT === */
+body {
+    background-color: var(--bg-dark);
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1; /* Konten utama akan mengisi ruang yang tersedia */
+}
+
+#particles-js {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+}
+
+/* === HEADER === */
+header {
+    background-color: var(--header-bg);
+    backdrop-filter: blur(6px);
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #222;
+}
+
+.logo-icon {
+    width: 60px;
+    height: 60px;
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+header h1 {
+    color: var(--accent);
+    font-size: 1.8rem;
+    display: flex;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    color: var(--text);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+/* === CONTAINER === */
+.container {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 30px;
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: var(--accent);
+    margin-bottom: 40px;
+    text-shadow: 0 0 10px var(--accent);
+}
+
+/* === PODIUM === */
+.podium {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+.podium-box {
+    text-align: center;
+    width: 160px;
+    padding: 20px;
+    background: var(--table-bg);
+    border: 2px solid var(--table-border);
+    border-radius: 12px 12px 0 0;
+    box-shadow: 0 0 15px rgba(0, 255, 195, 0.2);
+    color: var(--text);
+    font-weight: bold;
+    transition: all 0.3s ease-in-out;
+    position: relative;
+}
+
+.podium-box:hover {
+    transform: translateY(-10px) scale(1.05);
+}
+
+/* Menghilangkan height di CSS, karena sudah diatur di HTML */
+.podium-box.first { background: linear-gradient(to top, #222, #333); }
+.podium-box.second { background: linear-gradient(to top, #1a1a1a, #222); }
+.podium-box.third { background: linear-gradient(to top, #1a1a1a, #222); }
+
+.podium-box .rank {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.podium-box .name {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.podium-box .title-podium {
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.podium-box .score {
+    font-size: 1.5rem;
+    color: var(--accent);
+}
+
+/* === TABLE LEADERBOARD === */
+.leaderboard-table {
+    width: 100%;
+    border-collapse: collapse;
+    max-width: 900px;
+    background-color: rgba(0, 0, 0, 0.4);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(0, 255, 153, 0.05);
+}
+
+.leaderboard-table th,
+.leaderboard-table td {
+    padding: 15px 20px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.leaderboard-table th {
+    background-color: rgba(0, 255, 200, 0.15);
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-size: 0.9rem;
+    border: none;
+}
+
+.leaderboard-table tr:nth-child(odd) {
+    background-color: var(--row-dark);
+}
+
+.leaderboard-table tr:nth-child(even) {
+    background-color: var(--row-light);
+}
+
+.leaderboard-table td {
+    color: var(--text);
+    font-size: 1rem;
+}
+
+.leaderboard-table .title-label {
+    background-color: var(--accent);
+    color: var(--bg-dark);
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* === FOOTER === */
+footer {
+    margin-top: auto;
+    padding: 20px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--muted);
+    background-color: var(--header-bg);
+    backdrop-filter: blur(4px);
+    border-top: 1px solid #222;
+}

@@ -1,0 +1,299 @@
+/* === RESET DASAR === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* === WARNA UTAMA === */
+:root {
+  --bg-dark: #0d0d0d;
+  --accent: #00ff99;
+  --text: #ffffff;
+  --muted: #999;
+  --header-bg: rgba(0, 0, 0, 0.7);
+  --card-bg: rgba(0, 0, 0, 0.5);
+}
+
+/* === BODY === */
+body {
+  background-color: var(--bg-dark);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* === HEADER === */
+header {
+  background-color: var(--header-bg);
+  backdrop-filter: blur(5px);
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #222;
+}
+
+header h1 {
+  color: var(--accent);
+  font-size: 1.6rem;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav a {
+  color: var(--text);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+/* === SECTION CONTAINER === */
+.container {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 30px;
+  text-align: center;
+}
+
+.container h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: var(--accent);
+}
+
+/* === CARD LIST === */
+.card-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* === CARD CHALLENGE === */
+.card {
+  background-color: var(--card-bg);
+  padding: 20px;
+  border-radius: 12px;
+  border-left: 4px solid var(--accent);
+  box-shadow: 0 0 10px rgba(0,255,153,0.1);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  font-size: 1.3rem;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: var(--muted);
+  margin-bottom: 15px;
+}
+
+/* === BUTTON === */
+.card button {
+  background-color: var(--accent);
+  color: #000;
+  font-weight: bold;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.card button:hover {
+  background-color: #00cc7a;
+}
+
+h3 {
+  color: #00ffc3;
+  margin-top: 40px;
+  border-bottom: 2px solid #00ffc3;
+  padding-bottom: 5px;
+}
+
+.card-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.card {
+  background: #111;
+  border: 1px solid #00ffc3;
+  border-radius: 8px;
+  padding: 16px;
+  width: 280px;
+  box-shadow: 0 0 10px #00ffc355;
+}
+
+.card h4 {
+  margin: 0;
+  font-size: 1.1em;
+  color: #00ffc3;
+}
+
+.challenge-section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+.challenge-section h3 {
+  display: inline-block;
+  border-top: 2px solid #00ffc3;
+  border-bottom: 2px solid #00ffc3;
+  padding: 10px 20px;
+  margin-bottom: 20px;
+}
+
+.logo-icon {
+  width: 75px;       /* atur ukuran sesuai kebutuhan */
+  height: 75px;
+  vertical-align: middle;
+  margin-right: 5px;
+  margin-left: 5px;
+}
+.category-nav {
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+  margin-bottom: 30px;
+  padding: 10px 0;
+}
+
+.category-nav a {
+  background-color: #111;
+  color: #00ffc3;
+  padding: 8px 15px;
+  border: 1px solid #00ffc3;
+  border-radius: 20px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.2s ease;
+}
+
+.category-nav a:hover {
+  background-color: #00ffc3;
+  color: #000;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.modal {
+  display: none; /* disembunyikan secara default */
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.8);
+}
+
+.modal-content {
+  background-color: #1a1a1a;
+  margin: 10% auto;
+  padding: 20px;
+  border: 1px solid #00ffc3;
+  width: 80%;
+  max-width: 500px;
+  border-radius: 10px;
+  color: white;
+}
+
+.modal-content h3 {
+  margin-top: 0;
+  color: #00ffc3;
+}
+
+.modal-content input {
+  width: 100%;
+  padding: 8px;
+  margin: 15px 0;
+  border-radius: 5px;
+  border: 1px solid #00ffc3;
+  background: #000;
+  color: #fff;
+}
+
+.modal-content button {
+  padding: 8px 16px;
+  background-color: #00ffc3;
+  border: none;
+  color: #000;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.close {
+  float: right;
+  font-size: 24px;
+  color: #fff;
+  cursor: pointer;
+}
+
+footer {
+  margin-top: 100px;
+  padding: 20px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  background-color: var(--header-bg);
+  backdrop-filter: blur(4px);
+  border-top: 1px solid #222;
+}
+
+.modal-content p {
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  white-space: pre-wrap;
+}
+
+.modal-img {
+  width: 100%;
+  max-height: 200px;
+  object-fit: contain;
+  border-radius: 10px;
+  margin: 10px 0;
+  border: 1px solid #00ffcc;
+}
+
+main {
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+}
+
+#particles-js {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+main > .container {
+  position: relative;
+  z-index: 1;
+}

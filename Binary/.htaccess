@@ -1,0 +1,5 @@
+Options -Indexes
+# Menolak akses langsung ke semua file .txt
+<Files "*.txt">
+    Deny from all
+</Files>

@@ -1,0 +1,132 @@
+/* === RESET === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* === WARNA DASAR === */
+:root {
+  --bg-dark: #0d0d0d;
+  --text-main: #ffffff;
+  --text-muted: #999;
+  --accent: #00ff99;
+  --header-bg: rgba(0, 0, 0, 0.7);
+}
+
+/* === BODY & BACKGROUND === */
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* === HEADER === */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--header-bg);
+  backdrop-filter: blur(5px);
+  padding: 20px 40px;
+  border-bottom: 1px solid #222;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header h1 {
+  font-size: 1.6rem;
+  color: var(--accent);
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav a {
+  color: var(--text-main);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+/* === HERO SECTION === */
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 100px;
+  text-align: center;
+}
+
+.hero .logo {
+  width: 200px;
+  margin-bottom: 30px;
+}
+
+.hero h2 {
+  font-size: 2.2rem;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: var(--text-muted);
+}
+
+/* === FOOTER === */
+footer {
+  margin-top: 100px;
+  padding: 20px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  background-color: var(--header-bg);
+  backdrop-filter: blur(4px);
+  border-top: 1px solid #222;
+}
+
+.logo-icon {
+  width: 75px;       /* atur ukuran sesuai kebutuhan */
+  height: 75px;
+  vertical-align: middle;
+  margin-right: 5px;
+  margin-left: 5px;
+}
+
+.particles-wrapper {
+  position: relative;
+  width: 100%;
+  height: auto;
+  min-height: 400px; /* Ubah sesuai tinggi konten hero */
+  overflow: hidden;
+}
+
+#particles-js {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  background: transparent;
+}
+
+.hero {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  color: white;
+  padding: 2rem;
+}
+

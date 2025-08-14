@@ -1,0 +1,212 @@
+/* === RESET DASAR === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* === WARNA === */
+:root {
+  --bg-dark: #0d0d0d;
+  --accent: #00ff99;
+  --text: #ffffff;
+  --muted: #aaa;
+  --header-bg: rgba(0, 0, 0, 0.7);
+}
+
+/* === BODY === */
+body {
+  background-color: var(--bg-dark);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* === HEADER === */
+header {
+  background-color: var(--header-bg);
+  backdrop-filter: blur(6px);
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #222;
+}
+
+header h1 {
+  color: var(--accent);
+  font-size: 1.6rem;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav a {
+  color: var(--text);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+/* === CONTAINER === */
+.container {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 20px;
+}
+
+/* === PROFILE BOX === */
+.profile-box {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,255,153,0.1);
+}
+
+.profile-box h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+  color: var(--accent);
+}
+
+.profile-box p {
+  font-size: 1.1rem;
+  margin: 15px 0;
+  line-height: 1.4;
+}
+
+.profile-box strong {
+  color: var(--accent);
+}
+
+/* === LOGOUT BUTTON === */
+.profile-box button {
+  margin-top: 30px;
+  width: 100%;
+  padding: 12px;
+  background-color: #ff4444;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.profile-box button:hover {
+  background-color: #cc0000;
+}
+
+/* === FOOTER === */
+footer {
+  margin-top: 60px;
+  padding: 20px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--muted);
+  background-color: var(--header-bg);
+  backdrop-filter: blur(4px);
+  border-top: 1px solid #222;
+}
+
+.category-stats {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+  background-color: #111;
+  color: #0f0;
+  border: 1px solid #0f0;
+}
+
+.category-stats th, .category-stats td {
+  padding: 10px;
+  text-align: center;
+  border: 1px solid #0f0;
+}
+
+.category-stats th {
+  background-color: #0f0;
+  color: #000;
+}
+
+.logo-icon {
+  width: 75px;       /* atur ukuran sesuai kebutuhan */
+  height: 75px;
+  vertical-align: middle;
+  margin-right: 5px;
+  margin-left: 5px;
+}
+
+#particles-js {
+  position: fixed; /* biar full layar dan tetap stay di belakang */
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1; /* biar di belakang semua elemen */
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  padding: 50px 20px;
+}
+
+.history-button {
+    display: inline-block;
+    background-color: #00ffc3;
+    color: #000;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+    transition: background-color 0.2s ease;
+}
+
+.history-button:hover {
+    background-color: #00cc99;
+}
+
+/* Styling untuk tombol riwayat poin */
+.history-button {
+    background-color: var(--accent); /* atau warna apa pun yang Anda suka */
+    color: var(--bg-dark);
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-decoration: none; /* Penting untuk menghilangkan garis bawah */
+    transition: background-color 0.3s ease;
+    display: inline-block; /* Agar tombol bisa memiliki padding dan margin */
+    margin-top: 20px; /* Tambahkan ruang di atasnya */
+}
+
+.history-button:hover {
+    background-color: #00cc88; /* Warna saat tombol di-hover */
+}
+
+/* Pastikan tombol logout juga memiliki gaya yang konsisten */
+.profile-box form button[type="submit"] {
+    background-color: #ff4444;
+    color: white;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.profile-box form button[type="submit"]:hover {
+    background-color: #cc0000;
+}

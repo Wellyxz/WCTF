@@ -1,0 +1,145 @@
+/* === RESET DASAR === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* === WARNA === */
+:root {
+  --bg-dark: #0d0d0d;
+  --accent: #00ff99;
+  --text: #ffffff;
+  --muted: #aaa;
+  --header-bg: rgba(0, 0, 0, 0.7);
+}
+
+/* === BODY === */
+body {
+  background-color: var(--bg-dark);
+  color: var(--text);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* === HEADER === */
+header {
+  background-color: var(--header-bg);
+  backdrop-filter: blur(5px);
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #222;
+}
+
+header h1 {
+  color: var(--accent);
+  font-size: 1.6rem;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav a {
+  color: var(--text);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+/* === CONTAINER === */
+.container {
+  max-width: 500px;
+  margin: 80px auto;
+  padding: 20px;
+}
+
+/* === REGISTER BOX === */
+.login-box {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,255,153,0.1);
+}
+
+.login-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: var(--accent);
+}
+
+.login-box form label {
+  display: block;
+  margin: 12px 0 5px;
+  font-weight: bold;
+}
+
+.login-box form input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background-color: #1a1a1a;
+  color: #fff;
+  border-radius: 6px;
+}
+
+.login-box form button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background-color: #0077ff;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.login-box form button:hover {
+  background-color: #005ecc;
+}
+
+.login-box .info {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.login-box .info a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.login-box .info a:hover {
+  text-decoration: underline;
+}
+
+/* === FOOTER === */
+footer {
+  margin-top: 60px;
+  padding: 20px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--muted);
+  background-color: var(--header-bg);
+  backdrop-filter: blur(4px);
+  border-top: 1px solid #222;
+}
+
+.logo-icon {
+  width: 75px;       /* atur ukuran sesuai kebutuhan */
+  height: 75px;
+  vertical-align: middle;
+  margin-right: 5px;
+  margin-left: 5px;
+}
